@@ -1,0 +1,12 @@
+# Python virtual environment
+venv/
+
+# Server stats directory (contains credentials)
+stats/
+
+# Browser "Save Page As" artifact directories
+careers_files/
+
+# OS files
+.DS_Store
+Thumbs.db
